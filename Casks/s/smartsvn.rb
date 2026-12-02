@@ -5,8 +5,7 @@ cask "smartsvn" do
   sha256 arm:   "66d9cc4f62d4eebf00d1c1162d5e982fe5046f15f6c63f7ee7e3a7ff34a853c8",
          intel: "1acdba42ed4283a6c079d5bd9d6d47d71edae2319a7bc43fef990d1a54fb867d"
 
-  url "https://download.syntevo.com/smartsvn/smartsvn-#{version.dots_to_underscores}-macos-#{arch}.dmg",
-      verified: "download.syntevo.com/smartsvn/"
+  url "https://download.syntevo.com/smartsvn/smartsvn-#{version.dots_to_underscores}-macos-#{arch}.dmg"
   name "SmartSVN"
   desc "Subversion client"
   homepage "https://www.smartsvn.com/"
